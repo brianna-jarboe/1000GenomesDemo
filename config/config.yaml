@@ -1,0 +1,22 @@
+project:
+  trait: "lung cancer"
+  output_dir: "data"
+
+clinvar:
+  base_url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
+  db: "clinvar"
+  retmax: 100000
+  api_key_env: "NCBI_API_KEY"
+
+gwas_catalog:
+  base_url: "https://www.ebi.ac.uk/gwas/rest/api"
+  page_size: 500
+
+1000g:
+  sample_panel_url: "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/20130606_g1k_3202_samples_ped_population.txt"
+
+1000g_30x:
+  base_url: "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20220422_3202_phased_SNV_INDEL_SV"
+  vcf_template: "1kGP_high_coverage_Illumina.chr{CHR}.filtered.SNV_INDEL_SV_phased_panel.vcf.gz"
+  vcf_template_x: "1kGP_high_coverage_Illumina.chrX.filtered.SNV_INDEL_SV_phased_panel.v2.vcf.gz"
+  vcf_template_y: ""

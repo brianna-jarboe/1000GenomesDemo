@@ -1,0 +1,33 @@
+# Conda
+.conda/
+*.yml.lock
+
+# Nextflow
+.nextflow/
+.nextflow.log*
+work/
+
+# Pipeline outputs (regenerated)
+data/
+results/
+
+# Data
+data/raw/
+data/processed/
+data/external/
+
+# SLURM logs
+slurm_logs/
+*.out
+*.err
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
